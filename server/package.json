@@ -1,0 +1,19 @@
+{
+  "name": "prosp-api-test",
+  "version": "1.0.0",
+  "description": "Test script for Prosp API",
+  "main": "post_lead.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "node post_lead.js",
+    "test:ts": "ts-node post_lead.ts"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+} 
